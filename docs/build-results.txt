@@ -1,0 +1,64 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> finora@9.0.0 check
+> npm test && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> finora@9.0.0 test
+> node --test tests/core.test.cjs
+
+✔ Empty state is valid (1.542027ms)
+✔ Empty totals (0.60569ms)
+✔ Income 10000 and expense 2500 (0.170024ms)
+✔ Negative balance (0.110683ms)
+✔ Exact cent sum (0.148948ms)
+✔ Large sum across 10000 records (4.649803ms)
+✔ Category sum in cents (4.578277ms)
+✔ Demo schema valid (1.617249ms)
+✔ Demo contains 60 entries (0.336555ms)
+✔ Demo has 5 budgets (0.304506ms)
+✔ Demo has 3 goals (0.325004ms)
+✔ Leap day valid (0.106709ms)
+✔ Invalid leap day (0.045621ms)
+✔ Impossible day rejected (0.032097ms)
+✔ Wrong format rejected (0.025296ms)
+✔ Schema version rejected (0.061229ms)
+✔ Incomplete backup rejected (0.040199ms)
+✔ Negative budget rejected (0.049775ms)
+✔ Impossible goal rejected (0.044291ms)
+✔ Duplicate operation IDs rejected (0.337596ms)
+✔ Invalid amount rejected (0.240294ms)
+✔ Sub-cent operation rejected (0.129574ms)
+✔ Unknown category rejected (0.13489ms)
+✔ Cash forecast 20000 plus 5000 times 12 (0.107163ms)
+✔ Cash forecast cent precision (0.071424ms)
+✔ CSV formula is neutralized (0.101898ms)
+✔ CSV quote escaping (0.122825ms)
+✔ HTML escaping (0.121754ms)
+✔ Zero rate payment (0.139951ms)
+✔ Zero rate total (0.102663ms)
+✔ Zero rate overpayment (0.050052ms)
+✔ Positive rate payment (0.088954ms)
+✔ Positive rate final balance (0.046229ms)
+✔ All principal returned (0.062091ms)
+✔ Schedule total matches total (0.066899ms)
+✔ Schedule payment = principal + interest (0.071001ms)
+✔ Maximum loan term has 360 lines (0.347463ms)
+✔ Single-month loan ends at zero (0.035071ms)
+✔ Application script syntax parses (1.34489ms)
+✔ Static sections and IDs are unique (0.765848ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 157.859296
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> finora@9.0.0 build
+> node build.mjs
+
+Built dist/index.html (93895 bytes), SHA-256 58940029007a0fc7566a543eaf0a3e90661158b19d919f2d0af14ebf2c91f637

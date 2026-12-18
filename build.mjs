@@ -1,0 +1,14 @@
+import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { Script } from 'node:vm';
+import { fileURLToPath } from 'node:url';
+import { join, dirname } from 'node:path';
+const root = dirname(fileURLToPath(import.meta.url));
+const source = readFileSync(join(root, 'index.html'));
+const script = source.toString('utf8').match(/<script>([\s\S]*?)<\/script>/);
+if (!script) throw new Error('JavaScript block missing');
+new Script(script[1]);
+mkdirSync(join(root,'dist'),{recursive:true});
+writeFileSync(join(root,'dist','index.html'),source);
+const digest = createHash('sha256').update(source).digest('hex');
+console.log(`Built dist/index.html (${source.length} bytes), SHA-256 ${digest}`);

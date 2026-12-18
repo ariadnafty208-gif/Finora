@@ -1,0 +1,8 @@
+{
+  "name": "finora",
+  "version": "9.0.0",
+  "private": true,
+  "description": "Finora: автономный учебный веб-сервис личных финансов",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test tests/core.test.cjs", "build": "node build.mjs", "check": "npm test && npm run build" }
+}
